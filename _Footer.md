@@ -1,0 +1,1 @@
+Automatic system diagram: https://i.imgur.com/GyUdqHe.jpg
