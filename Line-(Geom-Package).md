@@ -1,7 +1,7 @@
->  ###  Line class:creats a line equastion between two points.ax-b or Y(if y=a) or X (if x=a).MMX/MMY the range of y or x. calcuated by pixels.
+>  ###  Line class:creats a line equastion between two points.ax-b or Y(if y=a) or X (if x=a).MMX/MMY the range of y or x. 
 
 # **_Main Functions_** 
-## public Line(Point3D inPixel1,Point3D inPixel2)
+## public Line(Point3D p1,Point3D p2)
 Constructor.
 <br/>
 **calculates one of the following equations:**
