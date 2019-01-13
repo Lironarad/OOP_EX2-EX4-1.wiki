@@ -5,7 +5,6 @@
 # **Planning the automatic system for Ex4-**
 #  Algorithms:
 ##  1.Connected graph Class
-> https://github.com/Lironarad/OOP_EX2-EX4-1.wiki.git
 ### Idea formation
 First we understood that in order to find the shortest path to the next fruit,
 we needed to avoid the walls of the blocks.
