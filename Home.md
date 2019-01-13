@@ -10,7 +10,7 @@
 First we understood that in order to find the shortest path to the next fruit,
 we needed to avoid the walls of the blocks.
 So we translated the blocks to 4 different vertexes.
-Know all we had to do is formatting a path for the player through those vertexes.
+now all we had to do is formatting a path for the player through those vertexes.
 
 ### Practical Stage
 So we built a concept, a graph connected by neighbors. while considering the walls.
