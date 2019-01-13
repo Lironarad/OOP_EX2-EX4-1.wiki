@@ -6,4 +6,6 @@ Iterates over the game fruits.
 <br/>
 Finds the fruit neighbors.
 <br/>
+Usese Dijakstra Algorithm made by "Boaz ben-moshe".
+<br/>
 Saves data of the Closest Fruit.
