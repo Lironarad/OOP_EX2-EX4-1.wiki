@@ -1,7 +1,7 @@
 ## Welcome to the OOP_EX2-EX4-1 wiki!
 * Authors: Liron arad, Maoz grossman & Michael lemberger
 
-![Pacman](http://www.classicgaming.cc/classics/pac-man/images/web/web-lisnovski-pac-man.gif)
+![Diagram](https://i.imgur.com/GyUdqHe.jpg)
 
 # **Planning the automatic system for Ex4-**
 #  Algorithms:
@@ -33,5 +33,5 @@ contains the neighbors.
 ##  2.Geom.Line
 Represents an edge between two vertexes.
 
-
+![Pacman](http://www.classicgaming.cc/classics/pac-man/images/web/web-lisnovski-pac-man.gif)
  
