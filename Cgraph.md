@@ -12,4 +12,6 @@ We do this in order to check if two points edge goes inside the borders of a blo
 ## public void IsConnected(Node vertex,ArrayList<Node> nodes)
 Builds A line between two vertexes, than Iterates over the walls and check if the line is cutting one of the walls line equation. (x=a or y=b).
 If we find a vertex* that the line to him is not cutting any wall, we add to our node "vertex" neighbors list ,the node vertex*.
+
+![Neighbors explanation](https://i.imgur.com/yvXh16K.jpg)
  
