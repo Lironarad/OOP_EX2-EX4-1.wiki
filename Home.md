@@ -1,5 +1,5 @@
 ## Welcome to the OOP_EX2-EX4-1 wiki!
-* Authors: Liron arad, Maoz grossman & Michael lemberger
+* Authors: Liron Arad, Maoz Grossman & Michael Lemberger
 
 ![Diagram](https://i.imgur.com/GyUdqHe.jpg)
 
