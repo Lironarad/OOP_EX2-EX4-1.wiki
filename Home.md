@@ -18,10 +18,12 @@ So we built a concept, a graph connected by neighbors. while considering the wal
 We had an Dijkstra algorithm by "Boaz ben-moshe", but we needed a class that finds the neighbors
 of every fruit (not part of the Dijakstra Algorithm) and after that saving the information about the closest fruit.
 <br/>
+
 # Thread-
-##Ex4_Auto
+##  Ex4_Auto
 A thread based on "Boaz ben-moshe"'s thread.
 We added a rotate function to generate the general direction of the player in any given time.
+
 <br/>
 # Various-
 ##  1-GIS.Node-
