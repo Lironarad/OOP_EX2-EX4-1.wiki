@@ -3,5 +3,7 @@
 # **_Main Functions_** 
 ## public void runAlgo()
 Iterates over the game fruits. 
+</br>
 Finds the fruit neighbors.
+</br>
 Saves data of the Closest Fruit.
