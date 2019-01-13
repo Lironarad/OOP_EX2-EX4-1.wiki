@@ -2,8 +2,8 @@
 
 ![Pacman](http://www.classicgaming.cc/classics/pac-man/images/web/web-lisnovski-pac-man.gif)
 
-> Planning the automatic system for Ex4-
->  Algorithms-
+# **Planning the automatic system for Ex4-**
+#  Algorithms-
 ##  1-Connected graph Class-
 ### Idea formation
 First we understood that in order to find the shortest path to the next fruit,
@@ -17,13 +17,13 @@ So we built a concept, a graph connected by neighbors. while considering the wal
 ##  2-DijakstraAlgo Class-
 We had an Dijkstra algorithm by "Boaz ben-moshe", but we needed a class that finds the neighbors
 of every fruit (not part of the Dijakstra Algorithm) and after that saving the information about the closest fruit.
-
-> Thread-
+<br/>
+# Thread-
 ##Ex4_Auto
 A thread based on "Boaz ben-moshe"'s thread.
 We added a rotate function to generate the general direction of the player in any given time.
-
-> Various-
+<br/>
+# Various-
 ##  1-GIS.Node-
 A node representing a vertex with metadata.
 contains the neighbors.
