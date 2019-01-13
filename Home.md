@@ -23,7 +23,6 @@ of every fruit (not part of the Dijakstra Algorithm) and after that saving the i
 ##  Ex4_Auto
 A thread based on "Boaz ben-moshe"'s thread.
 We added a rotate function to generate the general direction of the player in any given time.
-
 <br/>
 # Various:
 ##  1.GIS.Node
